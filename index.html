@@ -7,14 +7,14 @@
 <meta name="description" content="Concept redesign: Anglo Oil Filtration purifies transformer, hydraulic and heat transfer oil and diesel on site with its own Oilfil® high vacuum centrifugal system. Serving South Africa and Namibia since 1980.">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#0c1a24">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230c1a24'/%3E%3Cpath d='M32 10C25 21 18 29 18 38a14 14 0 0 0 28 0c0-9-7-17-14-28z' fill='%23f2a922'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'%3E%3Cg transform='rotate(-16 32 39)'%3E%3Cpath d='M58.5 37.2A27 9.5 0 0 0 5.5 37.2' fill='none' stroke='%23c7cdd2' stroke-width='2.6' stroke-linecap='round'/%3E%3C/g%3E%3Cpath d='M32 5C26.5 15 16.5 25.5 16.5 37.5a15.5 15.5 0 0 0 31 0C47.5 25.5 37.5 15 32 5z' fill='%23ffd400'/%3E%3Cpath d='M32 5c5.5 10 15.5 20.5 15.5 32.5A15.5 15.5 0 0 1 32 53z' fill='%23f0bf00'/%3E%3Cpath d='M23.5 33c0-5 2.6-9.6 5.4-13.6' stroke='%23fff' stroke-opacity='.85' stroke-width='3' stroke-linecap='round' fill='none'/%3E%3Cg transform='rotate(-16 32 39)'%3E%3Cpath d='M5.5 40.8A27 9.5 0 0 0 58.5 40.8' fill='none' stroke='%23c7cdd2' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpath d='M58.6 33.4l2.8 5.1-5.7.3z' fill='%23c7cdd2'/%3E%3Cpath d='M5.4 44.6l-2.8-5.1 5.7-.3z' fill='%23c7cdd2'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Outfit:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
   --ink:#0c1a24;--ink-2:#13293a;--ink-3:#1c3a50;
-  --amber:#f2a922;--amber-d:#c9850a;--amber-l:#fff4dc;
+  --amber:#ffd21f;--amber-d:#0a7fb8;--amber-l:#e2f4fc;--cyan:#1fb8f2;--cyan-d:#0a7fb8;
   --paper:#f7f5f0;--white:#fff;--line:#e4e0d6;
   --text:#1d2a33;--muted:#5b6872;--on-dark:#d7e1e8;--on-dark-2:#9fb2c0;
   --r:14px;--r-lg:22px;--shadow:0 10px 30px -12px rgba(12,26,36,.25);
@@ -30,11 +30,11 @@ button,input,select,textarea{font:inherit;color:inherit}
 .wrap{width:min(1180px,100% - 40px);margin-inline:auto}
 .eyebrow{display:inline-flex;align-items:center;gap:8px;font:700 13px/1 Manrope,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--amber-d)}
 .eyebrow::before{content:"";width:22px;height:2px;background:currentColor;border-radius:2px}
-.on-dark .eyebrow{color:var(--amber)}
+.on-dark .eyebrow{color:var(--cyan)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 22px;border-radius:999px;font:700 16px/1 Manrope,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s,background .15s,box-shadow .15s;white-space:nowrap}
 .btn:hover{transform:translateY(-1px)}
-.btn-primary{background:var(--amber);color:var(--ink);box-shadow:0 8px 20px -8px rgba(242,169,34,.7)}
-.btn-primary:hover{background:#ffb935}
+.btn-primary{background:var(--amber);color:var(--ink);box-shadow:0 8px 20px -8px rgba(255,210,31,.7)}
+.btn-primary:hover{background:#ffdc4d}
 .btn-ghost{border-color:rgba(255,255,255,.35);color:#fff}
 .btn-ghost:hover{background:rgba(255,255,255,.08)}
 .btn-dark{background:var(--ink);color:#fff}
@@ -51,9 +51,9 @@ button,input,select,textarea{font:inherit;color:inherit}
 header.site{position:sticky;top:0;z-index:50;background:rgba(12,26,36,.96);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid rgba(255,255,255,.06)}
 .head{height:var(--head);display:flex;align-items:center;gap:20px}
 .logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff;flex:none}
-.logo svg{width:38px;height:38px}
-.logo b{display:block;font:800 17px/1.05 Manrope,sans-serif;letter-spacing:.06em}
-.logo small{display:block;font:600 10.5px/1.2 Inter,sans-serif;letter-spacing:.22em;color:var(--amber);text-transform:uppercase;margin-top:3px}
+.logo svg{width:46px;height:46px;overflow:visible}
+.logo b{display:block;font:800 21px/1 Outfit,Manrope,sans-serif;letter-spacing:.02em;color:var(--cyan)}
+.logo small{display:block;font:700 10.5px/1.2 Outfit,Inter,sans-serif;letter-spacing:.2em;color:var(--cyan);margin-top:4px}
 nav.main{margin-left:auto}
 nav.main ul{display:flex;gap:4px;list-style:none}
 nav.main a{display:block;padding:10px 12px;border-radius:10px;color:var(--on-dark);text-decoration:none;font:600 15px/1 Manrope,sans-serif}
@@ -67,8 +67,8 @@ nav.main a:hover{color:#fff;background:rgba(255,255,255,.07)}
 .menu-btn svg{width:26px;height:26px;margin:auto}
 
 /* hero */
-.hero{background:radial-gradient(1200px 600px at 85% -10%,rgba(242,169,34,.18),transparent 60%),linear-gradient(180deg,var(--ink) 0%,var(--ink-2) 100%);color:var(--on-dark);overflow:hidden;position:relative}
-.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:1px;background:linear-gradient(90deg,transparent,rgba(242,169,34,.5),transparent)}
+.hero{background:linear-gradient(100deg,rgba(12,26,36,.97) 0%,rgba(12,26,36,.9) 45%,rgba(12,26,36,.72) 100%),url("https://images.unsplash.com/photo-1780396140802-52309c205050?auto=format&fit=crop&w=2000&q=80") center/cover no-repeat,var(--ink);color:var(--on-dark);overflow:hidden;position:relative}
+.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:1px;background:linear-gradient(90deg,transparent,rgba(255,210,31,.5),transparent)}
 .hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:48px;align-items:center;padding:84px 0 72px}
 .hero h1{color:#fff;font-size:clamp(38px,5.4vw,64px);font-weight:800;margin:18px 0 20px;letter-spacing:-.02em}
 .hero h1 em{font-style:normal;color:var(--amber)}
@@ -78,7 +78,7 @@ nav.main a:hover{color:#fff;background:rgba(255,255,255,.07)}
 .hero-note span{display:inline-flex;align-items:center;gap:7px}
 .hero-note svg{width:16px;height:16px;color:var(--amber)}
 .hero-art{position:relative}
-.jars{background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.1);border-radius:var(--r-lg);padding:28px 24px 20px}
+.jars{background:linear-gradient(160deg,rgba(19,41,58,.85),rgba(12,26,36,.78));backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.1);border-radius:var(--r-lg);padding:28px 24px 20px}
 .jars svg{width:100%;height:auto}
 .jars figcaption{text-align:center;font-size:13px;color:var(--on-dark-2);margin-top:10px}
 .badge-float{position:absolute;left:-18px;bottom:-18px;background:var(--amber);color:var(--ink);border-radius:16px;padding:14px 18px;box-shadow:var(--shadow);font:800 15px/1.2 Manrope,sans-serif}
@@ -112,7 +112,7 @@ section{padding:96px 0}
 .svc p{color:var(--muted);font-size:16px}
 .svc ul{list-style:none;margin:16px 0 22px;display:grid;gap:8px;font-size:15px}
 .svc li{display:flex;gap:10px;align-items:flex-start}
-.svc li::before{content:"";flex:none;width:18px;height:18px;margin-top:3px;border-radius:50%;background:var(--amber-l) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23c9850a' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/12px no-repeat}
+.svc li::before{content:"";flex:none;width:18px;height:18px;margin-top:3px;border-radius:50%;background:var(--amber-l) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230a7fb8' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/12px no-repeat}
 .svc .ask{margin-top:auto;align-self:flex-start;background:none;border:0;padding:0;font:700 15px/1 Manrope,sans-serif;color:var(--ink);display:inline-flex;align-items:center;gap:8px;cursor:pointer;border-bottom:2px solid var(--amber);padding-bottom:4px}
 .svc .ask:hover{color:var(--amber-d)}
 
@@ -130,7 +130,7 @@ section{padding:96px 0}
 .checklist ol{list-style:none;counter-reset:c;display:grid;gap:12px}
 .checklist li{counter-increment:c;display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:start;padding-bottom:12px;border-bottom:1px dashed rgba(255,255,255,.1)}
 .checklist li:last-child{border-bottom:0;padding-bottom:0}
-.checklist li::before{content:counter(c,decimal-leading-zero);font:800 13px/34px Manrope,sans-serif;text-align:center;border-radius:10px;background:rgba(242,169,34,.14);color:var(--amber);height:34px}
+.checklist li::before{content:counter(c,decimal-leading-zero);font:800 13px/34px Manrope,sans-serif;text-align:center;border-radius:10px;background:rgba(255,210,31,.14);color:var(--amber);height:34px}
 .checklist li b{color:#fff;font-weight:600}
 .report{margin-top:20px;display:flex;gap:14px;align-items:center;background:var(--amber);color:var(--ink);border-radius:var(--r);padding:16px 18px;font-weight:600}
 .report svg{width:28px;height:28px;flex:none}
@@ -171,9 +171,9 @@ section{padding:96px 0}
 .year-cap{color:var(--on-dark-2);margin-top:14px;font-size:15px}
 .story h2{color:#fff;font-size:clamp(28px,3.4vw,40px);margin:14px 0 18px}
 .story p{margin-bottom:14px;color:var(--on-dark)}
-.timeline{list-style:none;margin-top:26px;display:grid;gap:14px;border-left:2px solid rgba(242,169,34,.35);padding-left:22px}
+.timeline{list-style:none;margin-top:26px;display:grid;gap:14px;border-left:2px solid rgba(255,210,31,.35);padding-left:22px}
 .timeline li{position:relative;font-size:15.5px}
-.timeline li::before{content:"";position:absolute;left:-29px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--amber);box-shadow:0 0 0 4px rgba(242,169,34,.2)}
+.timeline li::before{content:"";position:absolute;left:-29px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--amber);box-shadow:0 0 0 4px rgba(255,210,31,.2)}
 .timeline b{color:#fff}
 
 /* contact */
@@ -183,7 +183,7 @@ section{padding:96px 0}
 .contact-card p.sub{color:var(--on-dark-2);font-size:15px;margin-bottom:22px}
 .cline{display:flex;gap:14px;align-items:center;padding:14px;border-radius:var(--r);text-decoration:none;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);margin-bottom:10px;transition:background .15s}
 .cline:hover{background:rgba(255,255,255,.09)}
-.cline .ci{width:44px;height:44px;border-radius:12px;background:rgba(242,169,34,.15);color:var(--amber);display:grid;place-items:center;flex:none}
+.cline .ci{width:44px;height:44px;border-radius:12px;background:rgba(255,210,31,.15);color:var(--amber);display:grid;place-items:center;flex:none}
 .cline .ci svg{width:22px;height:22px}
 .cline small{display:block;color:var(--on-dark-2);font-size:12.5px;letter-spacing:.04em}
 .cline b{display:block;color:#fff;font-weight:600;font-size:16px;word-break:break-word}
@@ -200,7 +200,7 @@ form.quote p.sub{color:var(--muted);font-size:15px;margin-bottom:22px}
 .field label i{font-style:normal;color:var(--amber-d)}
 .field input,.field select,.field textarea{width:100%;border:1.5px solid #d9d4c7;background:#fcfbf8;border-radius:12px;padding:13px 14px;font-size:16px;transition:border-color .15s,box-shadow .15s}
 .field textarea{min-height:110px;resize:vertical}
-.field input:focus,.field select:focus,.field textarea:focus{outline:0;border-color:var(--amber);box-shadow:0 0 0 4px rgba(242,169,34,.18);background:#fff}
+.field input:focus,.field select:focus,.field textarea:focus{outline:0;border-color:var(--amber);box-shadow:0 0 0 4px rgba(255,210,31,.18);background:#fff}
 .field .err{display:none;color:#b5513b;font-size:13px}
 .field.invalid input,.field.invalid select{border-color:#b5513b}
 .field.invalid .err{display:block}
@@ -211,6 +211,8 @@ form.quote p.sub{color:var(--muted);font-size:15px;margin-bottom:22px}
 .chips input:checked+span{background:var(--ink);border-color:var(--ink);color:#fff}
 .chips input:focus-visible+span{outline:3px solid var(--amber);outline-offset:2px}
 .form-foot{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:22px}
+.btn-wa{background:#1fa855;color:#fff}
+.btn-wa:hover{background:#178d47}
 .form-foot small{color:var(--muted);font-size:13.5px;flex:1;min-width:220px}
 .sent{display:none;margin-top:18px;padding:16px 18px;border-radius:var(--r);background:#eef7ee;border:1px solid #cfe5cf;color:#22502a;font-size:15px}
 .sent.show{display:block}
@@ -278,9 +280,9 @@ footer.site a:hover{color:var(--amber)}
   section{padding:60px 0}
   .sec-head{margin-bottom:32px}
   .sec-head p{font-size:16.5px}
-  .logo b{font-size:15px}
+  .logo b{font-size:18px}
   .logo small{font-size:9.5px;letter-spacing:.18em}
-  .logo svg{width:34px;height:34px}
+  .logo svg{width:40px;height:40px}
   .hero-grid{padding:40px 0 52px}
   .hero-cta .btn{flex:1 1 100%}
   .badge-float{left:12px;bottom:-16px;padding:11px 14px;font-size:14px}
@@ -296,6 +298,7 @@ footer.site a:hover{color:var(--amber)}
   .svc:last-child,.ind:last-child{grid-column:auto}
   .svc,.compare,.checklist,.contact-card,form.quote{padding:22px}
   .ind{padding:20px}
+  .ind-img{width:calc(100% + 40px);margin:-20px -20px 16px}
   .stat-row{grid-template-columns:1fr 1fr;gap:10px}
   .stat{padding:14px}
   .stat b{font-size:21px}
@@ -309,6 +312,21 @@ footer.site a:hover{color:var(--amber)}
   .concept-bar{font-size:12.5px}
 }
 nav.main .m-cta{display:none}
+/* photos */
+.photo{margin:28px 0 0;border-radius:var(--r-lg);overflow:hidden;border:1px solid rgba(255,255,255,.1);background:var(--ink-2)}
+.photo img{width:100%;height:100%;object-fit:cover;aspect-ratio:16/10}
+.ind{display:flex;flex-direction:column}
+.ind-img{width:calc(100% + 52px);max-width:none;margin:-26px -26px 20px;aspect-ratio:16/10;object-fit:cover;border-radius:var(--r-lg) var(--r-lg) 0 0;background:var(--line)}
+.ind{overflow:hidden}
+.ind-alert{background:var(--ink);border-color:var(--ink);justify-content:center}
+.ind-alert h3{color:#fff;font-size:22px}
+.ind-alert p{color:var(--on-dark)}
+.ind-alert p strong{color:#fff}
+.ind-alert .tag{color:var(--amber)}
+.ind-alert::before{content:"";width:52px;height:52px;border-radius:14px;margin-bottom:18px;background:rgba(255,210,31,.16) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffd21f' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10.3 3.9L1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z'/%3E%3Cpath d='M12 9v4M12 17h.01'/%3E%3C/svg%3E") center/26px no-repeat}
+.notes>.wrap>p.credits{margin:18px 0 0;font-size:13px;color:var(--muted)}
+.credits a{text-decoration:underline}
+
 </style>
 </head>
 <body>
@@ -321,8 +339,8 @@ nav.main .m-cta{display:none}
 <header class="site">
   <div class="wrap head">
     <a class="logo" href="#top" aria-label="Anglo Oil Filtration, home">
-      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#13293a"/><circle cx="32" cy="35" r="20" fill="none" stroke="#f2a922" stroke-opacity=".35" stroke-width="2.5" stroke-dasharray="4 5"/><path d="M32 12C26 22 20 29 20 37a12 12 0 0 0 24 0c0-8-6-15-12-25z" fill="#f2a922"/><path d="M27 38a5 5 0 0 0 5 5" stroke="#0c1a24" stroke-width="3" stroke-linecap="round" fill="none" opacity=".55"/></svg>
-      <span><b>ANGLO</b><small>Oil Filtration</small></span>
+      <svg viewBox="0 0 64 64" aria-hidden="true"><g transform="rotate(-16 32 39)"><path d="M58.5 37.2A27 9.5 0 0 0 5.5 37.2" fill="none" stroke="#c7cdd2" stroke-width="2.6" stroke-linecap="round"/></g><path d="M32 5C26.5 15 16.5 25.5 16.5 37.5a15.5 15.5 0 0 0 31 0C47.5 25.5 37.5 15 32 5z" fill="#ffd400"/><path d="M32 5c5.5 10 15.5 20.5 15.5 32.5A15.5 15.5 0 0 1 32 53z" fill="#f0bf00"/><path d="M23.5 33c0-5 2.6-9.6 5.4-13.6" stroke="#fff" stroke-opacity=".85" stroke-width="3" stroke-linecap="round" fill="none"/><g transform="rotate(-16 32 39)"><path d="M5.5 40.8A27 9.5 0 0 0 58.5 40.8" fill="none" stroke="#c7cdd2" stroke-width="2.6" stroke-linecap="round"/><path d="M58.6 33.4l2.8 5.1-5.7.3z" fill="#c7cdd2"/><path d="M5.4 44.6l-2.8-5.1 5.7-.3z" fill="#c7cdd2"/></g></svg>
+      <span class="wm"><b>ANGLO</b><small>OIL FILTRATION</small></span>
     </a>
     <nav class="main" id="mainNav" aria-label="Main">
       <ul>
@@ -389,9 +407,9 @@ nav.main .m-cta{display:none}
           </g>
           <!-- arrow / process -->
           <g transform="translate(176 118)">
-            <circle cx="34" cy="34" r="33" fill="#13293a" stroke="#f2a922" stroke-opacity=".5" stroke-width="2"/>
-            <circle cx="34" cy="34" r="22" fill="none" stroke="#f2a922" stroke-width="2.5" stroke-dasharray="5 6"/>
-            <path d="M24 34h20M38 27l7 7-7 7" stroke="#f2a922" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="34" cy="34" r="33" fill="#13293a" stroke="#ffd21f" stroke-opacity=".5" stroke-width="2"/>
+            <circle cx="34" cy="34" r="22" fill="none" stroke="#ffd21f" stroke-width="2.5" stroke-dasharray="5 6"/>
+            <path d="M24 34h20M38 27l7 7-7 7" stroke="#ffd21f" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
             <text x="34" y="92" text-anchor="middle" fill="#d7e1e8" font-family="Manrope,sans-serif" font-size="12" font-weight="700" letter-spacing="1.5">OILFIL&#174;</text>
             <text x="34" y="108" text-anchor="middle" fill="#9fb2c0" font-family="Inter,sans-serif" font-size="11">high vacuum</text>
             <text x="34" y="122" text-anchor="middle" fill="#9fb2c0" font-family="Inter,sans-serif" font-size="11">centrifugal</text>
@@ -401,8 +419,8 @@ nav.main .m-cta{display:none}
             <rect x="18" y="0" width="84" height="18" rx="5" fill="#2c4a60"/>
             <path d="M8 26h104v190a22 22 0 0 1-22 22H30A22 22 0 0 1 8 216z" fill="url(#clean)"/>
             <path d="M22 50v150" stroke="#fff" stroke-opacity=".45" stroke-width="6" stroke-linecap="round"/>
-            <path d="M8 26h104v190a22 22 0 0 1-22 22H30A22 22 0 0 1 8 216z" fill="url(#glass)" stroke="#f2a922" stroke-opacity=".7" stroke-width="2"/>
-            <text x="60" y="262" text-anchor="middle" fill="#f2a922" font-family="Manrope,sans-serif" font-size="15" font-weight="700" letter-spacing="2">AFTER</text>
+            <path d="M8 26h104v190a22 22 0 0 1-22 22H30A22 22 0 0 1 8 216z" fill="url(#glass)" stroke="#ffd21f" stroke-opacity=".7" stroke-width="2"/>
+            <text x="60" y="262" text-anchor="middle" fill="#ffd21f" font-family="Manrope,sans-serif" font-size="15" font-weight="700" letter-spacing="2">AFTER</text>
           </g>
         </svg>
         <figcaption>Water, sludge, gases and particles out. The same oil back in service.</figcaption>
@@ -480,6 +498,7 @@ nav.main .m-cta{display:none}
         <h2>A few hours of maintenance a year beats weeks of downtime.</h2>
         <p>Transformers are built tough, so they are easy to forget until one fails or, in rare cases, explodes. Almost all the electricity your business uses passes through them, and a failure means costly repairs and downtime most businesses can't afford.</p>
       </div>
+      <figure class="photo feature-photo"><img src="https://images.unsplash.com/photo-1509390221805-d1c887a72a00?auto=format&fit=crop&w=1400&q=80" alt="Insulators on a power transformer" loading="lazy" width="1400" height="900"></figure>
       <div class="stat-row">
         <div class="stat"><b>30,000 V+</b><span>Voltages many units handle every day</span></div>
         <div class="stat"><b>Hours to days</b><span>Typical annual service, depending on number and size of units</span></div>
@@ -540,12 +559,12 @@ nav.main .m-cta{display:none}
       <p>Our services cover the whole industrial sector. Here is what we see most often.</p>
     </div>
     <div class="ind-grid">
-      <div class="ind reveal"><span class="tag">Power &amp; buildings</span><h3>Transformers and substations</h3><p>Units in buildings, factories, substations and power stations run for years unseen. <strong>Annual maintenance</strong> keeps them out of the failure statistics.</p></div>
-      <div class="ind reveal"><span class="tag">Marine</span><h3>Vessels and fuel tanks</h3><p>Temperature swings between the sea and the tanks feed bacteria, which form sludge that blocks filters in rough seas. <strong>Purifying fuel and cleaning tanks</strong> solves it.</p></div>
-      <div class="ind reveal"><span class="tag">Manufacturing</span><h3>Hydraulic systems</h3><p>Gases in the oil cause oxidation and varnish, which change viscosity and lead to breakdowns. <strong>Degassing</strong> stops varnish before it forms.</p></div>
-      <div class="ind reveal"><span class="tag">Textiles</span><h3>Heat transfer systems</h3><p>Stenter frame systems run at about 220&deg;C. Push the boiler harder and carbon insulates the pipes, so it needs more heat and makes more carbon. <strong>We break that cycle.</strong></p></div>
-      <div class="ind reveal"><span class="tag">Fuel storage</span><h3>Diesel tanks and generators</h3><p>Contaminated diesel means blocked filters and higher costs. <strong>Diesel and tank cleaned together</strong>, on site, anywhere in the country.</p></div>
-      <div class="ind reveal"><span class="tag">Safety</span><h3>Fire risk in hot oil</h3><p>Light hydrocarbons in degraded heat transfer oil lower the temperature at which flammable vapour forms, so a leak is a bigger fire risk. <strong>Our filtration removes gases and contaminants.</strong></p></div>
+      <div class="ind reveal"><img class="ind-img" src="https://images.unsplash.com/photo-1509390144018-eeaf65052242?auto=format&fit=crop&w=900&q=80" alt="A pad-mounted power transformer" loading="lazy" width="900" height="560"><span class="tag">Power &amp; buildings</span><h3>Transformers and substations</h3><p>Units in buildings, factories, substations and power stations run for years unseen. <strong>Annual maintenance</strong> keeps them out of the failure statistics.</p></div>
+      <div class="ind reveal"><img class="ind-img" src="https://images.unsplash.com/photo-1605745341112-85968b19335b?auto=format&fit=crop&w=900&q=80" alt="A cargo vessel at sea" loading="lazy" width="900" height="560"><span class="tag">Marine</span><h3>Vessels and fuel tanks</h3><p>Temperature swings between the sea and the tanks feed bacteria, which form sludge that blocks filters in rough seas. <strong>Purifying fuel and cleaning tanks</strong> solves it.</p></div>
+      <div class="ind reveal"><img class="ind-img" src="https://images.unsplash.com/photo-1774867586714-529e7deabd0e?auto=format&fit=crop&w=900&q=80" alt="A hydraulic excavator arm" loading="lazy" width="900" height="560"><span class="tag">Manufacturing</span><h3>Hydraulic systems</h3><p>Gases in the oil cause oxidation and varnish, which change viscosity and lead to breakdowns. <strong>Degassing</strong> stops varnish before it forms.</p></div>
+      <div class="ind reveal"><img class="ind-img" src="https://images.unsplash.com/photo-1693463735697-73df1f35930d?auto=format&fit=crop&w=900&q=80" alt="Industrial pipework and valves" loading="lazy" width="900" height="560"><span class="tag">Textiles</span><h3>Heat transfer systems</h3><p>Stenter frame systems run at about 220&deg;C. Push the boiler harder and carbon insulates the pipes, so it needs more heat and makes more carbon. <strong>We break that cycle.</strong></p></div>
+      <div class="ind reveal"><img class="ind-img" src="https://images.unsplash.com/photo-1720670996646-2f5d69a10ee7?auto=format&fit=crop&w=900&q=80" alt="Industrial engine room machinery" loading="lazy" width="900" height="560"><span class="tag">Fuel storage</span><h3>Diesel tanks and generators</h3><p>Contaminated diesel means blocked filters and higher costs. <strong>Diesel and tank cleaned together</strong>, on site, anywhere in the country.</p></div>
+      <div class="ind ind-alert reveal"><span class="tag">Safety</span><h3>Fire risk in hot oil</h3><p>Light hydrocarbons in degraded heat transfer oil lower the temperature at which flammable vapour forms, so a leak is a bigger fire risk. <strong>Our filtration removes gases and contaminants.</strong></p></div>
     </div>
   </div>
 </section>
@@ -635,7 +654,8 @@ nav.main .m-cta{display:none}
         <div class="form-foot">
           <button class="btn btn-dark" type="submit">Send request
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-          <small>Your request opens in your email app, ready to send to our operations team.</small>
+          <button class="btn btn-wa" type="submit" id="waSend" value="wa" style="display:none">Send on WhatsApp</button>
+          <small>Your request opens in your email app or WhatsApp, ready to send to our operations team.</small>
         </div>
         <div class="sent" id="sentMsg" role="status" aria-live="polite">Your email app should now open with your request filled in. Press send there. If nothing opened, email <a href="mailto:Info@AngloOilFiltration.co.za">Info@AngloOilFiltration.co.za</a> or call <a href="tel:+27219489861">021 948 9861</a>.</div>
       </form>
@@ -655,10 +675,12 @@ nav.main .m-cta{display:none}
       <div class="note"><b>A quote form that works</b><s>Form showed a setup error, "get started" buttons went nowhere.</s> Now a short quote form, tap-to-call and tap-to-email everywhere, and a quote button on every service.</div>
       <div class="note"><b>No leftover template text</b><s>Lorem ipsum, a 2020 "Hello world!" post and the theme's own footer.</s> All removed; every word is about Anglo.</div>
       <div class="note"><b>Best selling points up front</b><s>Since 1980, the Oilfil&reg; system and SA and Namibia work sat on the History page.</s> Now in the hero and the strip right under it.</div>
-      <div class="note"><b>Contact details on the first screen</b><s>No phone number on the home page.</s> Phone in the header, the hero and a fixed call bar on phones. WhatsApp is ready to switch on once Anglo shares a number.</div>
+      <div class="note"><b>Contact details on the first screen</b><s>No phone number on the home page.</s> Phone in the header and the hero, WhatsApp in the contact card, and a fixed call and WhatsApp bar on phones.</div>
       <div class="note"><b>Built for phones first</b><s>Logo vanished on inner pages, a broken image and squeezed text.</s> One fast page, the logo stays put, and nothing breaks from 360px phones to large screens.</div>
+      <div class="note" style="grid-column:1/-1"><b>A brand that looks the part</b><s>Template photos and a theme look that didn't match the logo.</s> The yellow drop and blue wordmark from Anglo's logo set the colours, with sharp industrial photography.</div>
       <div class="note"><b>Clearer wording and titles</b><s>Bare page titles and an unfinished sentence on the diesel card.</s> Descriptive titles, plain benefits and the diesel copy rewritten.</div>
     </div>
+    <p class="credits">Logo redrawn from Anglo Oil Filtration's own logo for this concept. Photos from Unsplash, free to use under the Unsplash License: Jose Manuel Esp, American Public Power Association, Ian Taylor, Troy Mortier, IYYM and CAPTAIN NICK. Final site would use Anglo's own photos of its machines and team.</p>
   </div>
 </aside>
 
@@ -667,8 +689,8 @@ nav.main .m-cta{display:none}
     <div class="foot-grid">
       <div>
         <a class="logo" href="#top" aria-label="Back to top">
-          <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#13293a"/><circle cx="32" cy="35" r="20" fill="none" stroke="#f2a922" stroke-opacity=".35" stroke-width="2.5" stroke-dasharray="4 5"/><path d="M32 12C26 22 20 29 20 37a12 12 0 0 0 24 0c0-8-6-15-12-25z" fill="#f2a922"/></svg>
-          <span><b>ANGLO</b><small>Oil Filtration</small></span>
+          <svg viewBox="0 0 64 64" aria-hidden="true"><g transform="rotate(-16 32 39)"><path d="M58.5 37.2A27 9.5 0 0 0 5.5 37.2" fill="none" stroke="#c7cdd2" stroke-width="2.6" stroke-linecap="round"/></g><path d="M32 5C26.5 15 16.5 25.5 16.5 37.5a15.5 15.5 0 0 0 31 0C47.5 25.5 37.5 15 32 5z" fill="#ffd400"/><path d="M32 5c5.5 10 15.5 20.5 15.5 32.5A15.5 15.5 0 0 1 32 53z" fill="#f0bf00"/><path d="M23.5 33c0-5 2.6-9.6 5.4-13.6" stroke="#fff" stroke-opacity=".85" stroke-width="3" stroke-linecap="round" fill="none"/><g transform="rotate(-16 32 39)"><path d="M5.5 40.8A27 9.5 0 0 0 58.5 40.8" fill="none" stroke="#c7cdd2" stroke-width="2.6" stroke-linecap="round"/><path d="M58.6 33.4l2.8 5.1-5.7.3z" fill="#c7cdd2"/><path d="M5.4 44.6l-2.8-5.1 5.7-.3z" fill="#c7cdd2"/></g></svg>
+          <span class="wm"><b>ANGLO</b><small>OIL FILTRATION</small></span>
         </a>
         <p style="margin-top:16px;max-width:34em">On-site purification of transformer, hydraulic and heat transfer oil and diesel, plus annual transformer maintenance. Serving South Africa and Namibia since 1980.</p>
       </div>
@@ -696,8 +718,8 @@ nav.main .m-cta{display:none}
 
 <script>
 (function(){
-  // Settings: add Anglo's WhatsApp number (international format, digits only) to show the WhatsApp buttons.
-  var WHATSAPP = "";
+  // Settings: WhatsApp number for the WhatsApp buttons (international format, digits only). Leave empty to hide them.
+  var WHATSAPP = "27742263949";
   var EMAIL = "Info@AngloOilFiltration.co.za";
 
   document.getElementById('yr').textContent = new Date().getFullYear();
@@ -719,6 +741,11 @@ nav.main .m-cta{display:none}
     var wa = document.getElementById('waLine');
     wa.href = 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent('Hi Anglo Oil Filtration, I would like a quote.');
     wa.style.display = 'flex';
+    var bm = document.getElementById('barMail');
+    bm.href = wa.href; bm.target = '_blank'; bm.rel = 'noopener';
+    bm.innerHTML = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>WhatsApp';
+    var wb = document.getElementById('waSend');
+    if (wb) wb.style.display = 'inline-flex';
   }
 
   // service "ask" buttons preselect the form
@@ -760,6 +787,8 @@ nav.main .m-cta{display:none}
       v('message') ? 'Details: ' + v('message') : '',
       '', 'Thank you.'
     ].join('\n');
+    var viaWa = WHATSAPP && e.submitter && e.submitter.id === 'waSend';
+    if (viaWa) { window.open('https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(subject + '\n\n' + body), '_blank', 'noopener'); return; }
     window.location.href = 'mailto:' + EMAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
     document.getElementById('sentMsg').classList.add('show');
   });
